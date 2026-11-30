@@ -1,0 +1,16 @@
+# Portfólio — Henrique Medeiros
+
+Portfólio em formato de conversa: em vez de rolar uma página, você pergunta e eu te mostro o que importa (projetos, habilidades, currículo e contato).
+
+**Acesse:** https://rickmdrs.github.io
+
+## Projetos em destaque
+- **CAT.IA**: análise forense de documentos com IA (menção honrosa, Hackathon CREA Maranhão 2025)
+- **Pantero IA**: automação para afiliados com clientes pagantes
+- **Pit Stop na Faixa**: visão computacional para travessia de pedestres (EQT Lab 2026)
+- **Prumo RDO**: app de Registro Diário de Obra para uma construtora real
+
+## Tecnologia
+Página estática em HTML, CSS e JavaScript puro, publicada no GitHub Pages. Ícones: [Lucide](https://lucide.dev) (licença ISC).
+
+Inspirado no conceito de portfólio "AI native"; código e conteúdo próprios.
