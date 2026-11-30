@@ -2,7 +2,7 @@
 
 Portfólio em formato de conversa: em vez de rolar uma página, você pergunta e eu te mostro o que importa (projetos, habilidades, currículo e contato).
 
-**Acesse:** https://rickmdrs.github.io
+**Acesse:** https://rickmdrs.github.io/repositorio-henrique-medeiros/
 
 ## Projetos em destaque
 - **CAT.IA**: análise forense de documentos com IA (menção honrosa, Hackathon CREA Maranhão 2025)
