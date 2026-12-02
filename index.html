@@ -358,7 +358,7 @@ function openSheet(){$("sbox").innerHTML=`<h3>Pergunte qualquer coisa</h3><p sty
 function closeAll(){for(const id of["modal","light","sheet","welcome"])$(id).classList.remove("open")}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll();const car=$("car");if(car&&!$("modal").classList.contains("open")&&(e.key==="ArrowRight"||e.key==="ArrowLeft")&&document.activeElement.tagName!=="INPUT")car.scrollBy({left:(e.key==="ArrowRight"?1:-1)*car.clientWidth*.8,behavior:"smooth"})});
 for(const id of["logo","infob"])$(id).addEventListener("click",()=>$("welcome").classList.add("open"));
-function comecar(){closeAll();if(document.body.classList.contains("chat")){$("chatq").focus()}else{askQ("Quem é você? Quero te conhecer melhor.","eu")}}
+function comecar(){closeAll();busy=false;askQ("Quem é você? Quero te conhecer melhor.","eu")}
 $("wclose").addEventListener("click",e=>{e.stopPropagation();comecar()});
 }
 </script>
